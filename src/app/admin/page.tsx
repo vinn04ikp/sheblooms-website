@@ -1,0 +1,3 @@
+ "use client";
+import {useState} from "react";
+export default function Admin(){const [email,setEmail]=useState(""),[phone,setPhone]=useState("");return <main className="admin"><h1>SheBlooms store settings</h1><p>Demo settings page. These values are saved only in this browser and are not a secure admin system.</p><label>Business email<input value={email} onChange={e=>setEmail(e.target.value)} placeholder="Business email"/></label><label>Business phone<input value={phone} onChange={e=>setPhone(e.target.value)} placeholder="Business phone"/></label><button onClick={()=>{localStorage.setItem("sheblooms-contact",JSON.stringify({email,phone}));alert("Saved in this browser only.");}}>Save demo settings</button><p><a href="/">← Back to store</a></p></main>}
